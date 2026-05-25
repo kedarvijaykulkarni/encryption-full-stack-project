@@ -150,6 +150,10 @@ The client-side encryption key is derived from the user's password via PBKDF2. T
 
 2. Used Claude to scaffold the React component structure and Tailwind class patterns. Rewrote the `deriveKey` function in `crypto.js` to use the user's email as PBKDF2 salt material (hashed with SHA-256 for domain separation) rather than a hardcoded salt.
 
+
+## DEMO video link
+https://www.loom.com/share/b9dd27e9351245faa74676678eca0f5c
+
 3. Used Claude to generate the double-encryption architecture (client-side Web Crypto wrapping the server-side AES-256-GCM envelope). Decided myself to store the client payload as a single JSON blob encrypted by the server key, rather than adding separate `client_iv` and `client_auth_tag` columns to the schema.
 
 4. Wrote the Encryption Write-Up section independently, using the implementation as the source of truth and Claude's explanation of GCM vs CBC to cross-check the technical detail.
